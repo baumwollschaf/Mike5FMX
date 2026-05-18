@@ -1,0 +1,10 @@
+object MainForm: TMainForm
+  Left = 0
+  Top = 0
+  Caption = 'MIKE5 Interval Trainer'
+  ClientHeight = 760
+  ClientWidth = 1120
+  OnCreate = FormCreate
+  OnDestroy = FormDestroy
+  OnResize = FormResize
+end
